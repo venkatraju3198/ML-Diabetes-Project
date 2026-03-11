@@ -39,7 +39,7 @@ Diabetes Pedigree Function
 Age
 
 **Installation**
-Clone the Repository: git clone https://github.com/yourusername/diabetes-detection-ml.git
-Navigate to Project Directory: cd diabetes-detection-ml
+Clone the Repository: git clone https://github.com/venkatraju3198/ML-Diabetes-Project.git
+Navigate to Project Directory: cd ML-Diabetes-Project
 Install Dependencies: pip install -r requirements.txt
 Run the Application: python app.py
